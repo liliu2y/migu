@@ -317,18 +317,16 @@ ${replace}/970200274
 ${replace}/970201146
 #EXTINF:-1 tvg-id="陕西佳鑫伟业足球队VS青岛海浪明星联足球队" tvg-name="中国传承足球明星联赛 陕西佳鑫伟业足球队VS青岛海浪明星联足球队 全场回放（官方解说） 09:50" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/11/30/100000001131106c94a3.png" group-title="体育-昨天",中国传承足球明星联赛 陕西佳鑫伟业足球队VS青岛海浪明星联足球队 全场回放（官方解说） 09:50
 ${replace}/970202903
+#EXTINF:-1 tvg-id="精彩回顾：兹维列夫 vs 索内戈" tvg-name="美国网球公开赛 精彩回顾：兹维列夫 vs 索内戈 【回放】兹维列夫3-2索内戈（鸿昆） 12:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/9/3/100000000364106ba927.jpg" group-title="体育-昨天",美国网球公开赛 精彩回顾：兹维列夫 vs 索内戈 【回放】兹维列夫3-2索内戈（鸿昆） 12:00
+${replace}/967199701
 #EXTINF:-1 tvg-id="广西传承明星足球队VS云南省昆明凤凰橡胶足球队" tvg-name="中国传承足球明星联赛 广西传承明星足球队VS云南省昆明凤凰橡胶足球队 全场回放（官方解说） 13:50" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/11/30/100000001131106c94a3.png" group-title="体育-昨天",中国传承足球明星联赛 广西传承明星足球队VS云南省昆明凤凰橡胶足球队 全场回放（官方解说） 13:50
 ${replace}/970206031
 #EXTINF:-1 tvg-id="山东泰山传承足球队VS深圳传承明星足球队" tvg-name="中国传承足球明星联赛 山东泰山传承足球队VS深圳传承明星足球队 全场回放（官方解说） 13:50" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/11/30/100000001131106c94a3.png" group-title="体育-昨天",中国传承足球明星联赛 山东泰山传承足球队VS深圳传承明星足球队 全场回放（官方解说） 13:50
 ${replace}/970207543
 #EXTINF:-1 tvg-id="北京老男孩足球队VS湖北思翰传承足球队" tvg-name="中国传承足球明星联赛 北京老男孩足球队VS湖北思翰传承足球队 全场回放（官方解说） 15:50" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/11/30/100000001131106c94a3.png" group-title="体育-昨天",中国传承足球明星联赛 北京老男孩足球队VS湖北思翰传承足球队 全场回放（官方解说） 15:50
 ${replace}/970209964
-#EXTINF:-1 tvg-id="北京老男孩足球队VS湖北思翰传承足球队" tvg-name="中国传承足球明星联赛 北京老男孩足球队VS湖北思翰传承足球队 全场回放 15:50" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/11/30/100000001131106c94a3.png" group-title="体育-昨天",中国传承足球明星联赛 北京老男孩足球队VS湖北思翰传承足球队 全场回放 15:50
-${replace}/970210217
 #EXTINF:-1 tvg-id="辽宁足球明星队VS广州传承明星队" tvg-name="中国传承足球明星联赛 辽宁足球明星队VS广州传承明星队 全场回放（官方解说） 15:50" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/11/30/100000001131106c94a3.png" group-title="体育-昨天",中国传承足球明星联赛 辽宁足球明星队VS广州传承明星队 全场回放（官方解说） 15:50
 ${replace}/970209721
-#EXTINF:-1 tvg-id="辽宁足球明星队VS广州传承明星队" tvg-name="中国传承足球明星联赛 辽宁足球明星队VS广州传承明星队 全场回放 15:50" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/11/30/100000001131106c94a3.png" group-title="体育-昨天",中国传承足球明星联赛 辽宁足球明星队VS广州传承明星队 全场回放 15:50
-${replace}/970210132
 #EXTINF:-1 tvg-id="NBA精彩重播：勇士vs鹈鹕" tvg-name="NBA经典赛事 NBA精彩重播：勇士vs鹈鹕 全场回放（李天宇、于德豪、郭维盛、魏欣怡） 18:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/8/985164a0-1f05-4397-bf24-481207678231.png" group-title="体育-昨天",NBA经典赛事 NBA精彩重播：勇士vs鹈鹕 全场回放（李天宇、于德豪、郭维盛、魏欣怡） 18:00
 ${replace}/970200507
 #EXTINF:-1 tvg-id="天津83-75吉林" tvg-name="CBDL 天津83-75吉林 全场回放（赛场原声） 17:50" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/12/3/100000001605106525d8.png" group-title="体育-昨天",CBDL 天津83-75吉林 全场回放（赛场原声） 17:50
@@ -375,54 +373,34 @@ ${replace}/970216785
 ${replace}/970216804
 #EXTINF:-1 tvg-id="吉达国民VS迪拜青年国民" tvg-name="亚冠精英 吉达国民VS迪拜青年国民 全场回放（智能解说） 02:10" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/9/11/1000000012261060873b.png" group-title="体育-今天",亚冠精英 吉达国民VS迪拜青年国民 全场回放（智能解说） 02:10
 ${replace}/970216796
-#EXTINF:-1 tvg-id="老鹰VS凯尔特人" tvg-name="NBA 老鹰VS凯尔特人 庄宁宇 于德豪 陈正昊 07:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-今天",NBA 老鹰VS凯尔特人 庄宁宇 于德豪 陈正昊 07:30
-${replace}/970179516
-#EXTINF:-1 tvg-id="老鹰VS凯尔特人" tvg-name="NBA 老鹰VS凯尔特人 季孟年 07:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-今天",NBA 老鹰VS凯尔特人 季孟年 07:55
-${replace}/970179539
-#EXTINF:-1 tvg-id="老鹰VS凯尔特人" tvg-name="NBA 老鹰VS凯尔特人 英文原声 07:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-今天",NBA 老鹰VS凯尔特人 英文原声 07:55
-${replace}/970179598
+#EXTINF:-1 tvg-id="老鹰VS凯尔特人" tvg-name="NBA 老鹰VS凯尔特人 全场回放（庄宁宇,于德豪,陈正昊,王羽希） 07:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-今天",NBA 老鹰VS凯尔特人 全场回放（庄宁宇,于德豪,陈正昊,王羽希） 07:55
+${replace}/970220566
+#EXTINF:-1 tvg-id="老鹰VS凯尔特人" tvg-name="NBA 老鹰VS凯尔特人 全场回放（英文原声） 07:55" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-今天",NBA 老鹰VS凯尔特人 全场回放（英文原声） 07:55
+${replace}/970220400
+#EXTINF:-1 tvg-id="灰熊VS马刺" tvg-name="NBA 灰熊VS马刺 全场回放（ 杨健、丁彦雨航、曾令旭、秋童） 10:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-今天",NBA 灰熊VS马刺 全场回放（ 杨健、丁彦雨航、曾令旭、秋童） 10:25
+${replace}/970227692
+#EXTINF:-1 tvg-id="灰熊VS马刺" tvg-name="NBA 灰熊VS马刺 全场回放（朱立宇） 10:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-今天",NBA 灰熊VS马刺 全场回放（朱立宇） 10:25
+${replace}/970227878
+#EXTINF:-1 tvg-id="灰熊VS马刺" tvg-name="NBA 灰熊VS马刺 全场回放（洪荒） 10:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-今天",NBA 灰熊VS马刺 全场回放（洪荒） 10:25
+${replace}/970228230
 #EXTINF:-1 tvg-id="解锁播时任务 赢万份会员+限量周边" tvg-name="UFC格斗马拉松 解锁播时任务 赢万份会员+限量周边 格斗马拉松 00:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/11/6/1000000004131061b3d9.png" group-title="体育-今天",UFC格斗马拉松 解锁播时任务 赢万份会员+限量周边 格斗马拉松 00:00
 ${replace}/970023033
-#EXTINF:-1 tvg-id="undefined" tvg-name="咪咕体育日报 undefined 咪咕体育日报 第266期 08:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/10/7/100000001233106a7b6e.png" group-title="体育-今天",咪咕体育日报 undefined 咪咕体育日报 第266期 08:00
-${replace}/969920653
-#EXTINF:-1 tvg-id="2026-2027国际雪联单板滑雪U型场地世界杯" tvg-name="滑雪系列赛 2026-2027国际雪联单板滑雪U型场地世界杯 解说 09:05" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/12/1/1000000016041061e3fd.png" group-title="体育-今天",滑雪系列赛 2026-2027国际雪联单板滑雪U型场地世界杯 解说 09:05
-${replace}/970134098
-#EXTINF:-1 tvg-id="国羽德比！梁王、一百分组合出战" tvg-name="BWF 国羽德比！梁王、一百分组合出战 1号场地 09:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/5/25/100000001055106085dd.png" group-title="体育-今天",BWF 国羽德比！梁王、一百分组合出战 1号场地 09:30
-${replace}/970118945
-#EXTINF:-1 tvg-id="国羽德比！梁王、一百分组合出战" tvg-name="BWF 国羽德比！梁王、一百分组合出战 2号场地 09:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/5/25/100000001055106085dd.png" group-title="体育-今天",BWF 国羽德比！梁王、一百分组合出战 2号场地 09:30
-${replace}/970118957
-#EXTINF:-1 tvg-id="国羽德比！梁王、一百分组合出战" tvg-name="BWF 国羽德比！梁王、一百分组合出战 1号场地英文视角 09:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/5/25/100000001055106085dd.png" group-title="体育-今天",BWF 国羽德比！梁王、一百分组合出战 1号场地英文视角 09:30
-${replace}/970118986
-#EXTINF:-1 tvg-id="国羽德比！梁王、一百分组合出战" tvg-name="BWF 国羽德比！梁王、一百分组合出战 2号场地英文视角 09:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/5/25/100000001055106085dd.png" group-title="体育-今天",BWF 国羽德比！梁王、一百分组合出战 2号场地英文视角 09:30
-${replace}/970119011
-#EXTINF:-1 tvg-id="国羽德比！梁王、一百分组合出战" tvg-name="BWF 国羽德比！梁王、一百分组合出战 智能字幕 09:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/5/25/100000001055106085dd.png" group-title="体育-今天",BWF 国羽德比！梁王、一百分组合出战 智能字幕 09:30
-${replace}/970173837
-#EXTINF:-1 tvg-id="陕西佳鑫伟业足球队VS广西传承明星足球队" tvg-name="中国传承足球明星联赛 陕西佳鑫伟业足球队VS广西传承明星足球队 解说 09:50" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/11/30/100000001131106c94a3.png" group-title="体育-今天",中国传承足球明星联赛 陕西佳鑫伟业足球队VS广西传承明星足球队 解说 09:50
-${replace}/969943647
-#EXTINF:-1 tvg-id="陕西佳鑫伟业足球队VS广西传承明星足球队" tvg-name="中国传承足球明星联赛 陕西佳鑫伟业足球队VS广西传承明星足球队 赛场原声 09:50" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/11/30/100000001131106c94a3.png" group-title="体育-今天",中国传承足球明星联赛 陕西佳鑫伟业足球队VS广西传承明星足球队 赛场原声 09:50
-${replace}/969943678
-#EXTINF:-1 tvg-id="灰熊VS马刺" tvg-name="NBA 灰熊VS马刺 杨健 丁彦雨航 曾令旭 10:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-今天",NBA 灰熊VS马刺 杨健 丁彦雨航 曾令旭 10:00
-${replace}/970179676
-#EXTINF:-1 tvg-id="灰熊VS马刺" tvg-name="NBA 灰熊VS马刺 朱立宇 10:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-今天",NBA 灰熊VS马刺 朱立宇 10:25
-${replace}/970179691
-#EXTINF:-1 tvg-id="灰熊VS马刺" tvg-name="NBA 灰熊VS马刺 洪荒 10:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-今天",NBA 灰熊VS马刺 洪荒 10:25
-${replace}/970179701
-#EXTINF:-1 tvg-id="灰熊VS马刺" tvg-name="NBA 灰熊VS马刺 英文原声 10:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-今天",NBA 灰熊VS马刺 英文原声 10:25
-${replace}/970179644
-#EXTINF:-1 tvg-id="林诗栋迎战户上 石洵瑶PK佐藤瞳" tvg-name="WTT 林诗栋迎战户上 石洵瑶PK佐藤瞳 徐晨皓 12:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/9/28/1000000004041064e35e.png" group-title="体育-今天",WTT 林诗栋迎战户上 石洵瑶PK佐藤瞳 徐晨皓 12:00
+#EXTINF:-1 tvg-id="石洵瑶迎战佐藤瞳 林诗栋1-4户上" tvg-name="WTT 石洵瑶迎战佐藤瞳 林诗栋1-4户上 徐晨皓 12:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/9/28/1000000004041064e35e.png" group-title="体育-今天",WTT 石洵瑶迎战佐藤瞳 林诗栋1-4户上 徐晨皓 12:00
 ${replace}/970119729
-#EXTINF:-1 tvg-id="林诗栋迎战户上 石洵瑶PK佐藤瞳" tvg-name="WTT 林诗栋迎战户上 石洵瑶PK佐藤瞳 CCTV5+ 12:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/9/28/1000000004041064e35e.png" group-title="体育-今天",WTT 林诗栋迎战户上 石洵瑶PK佐藤瞳 CCTV5+ 12:00
+#EXTINF:-1 tvg-id="石洵瑶迎战佐藤瞳 林诗栋1-4户上" tvg-name="WTT 石洵瑶迎战佐藤瞳 林诗栋1-4户上 CCTV5+ 12:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/9/28/1000000004041064e35e.png" group-title="体育-今天",WTT 石洵瑶迎战佐藤瞳 林诗栋1-4户上 CCTV5+ 12:00
 ${replace}/970206688
-#EXTINF:-1 tvg-id="林诗栋迎战户上 石洵瑶PK佐藤瞳" tvg-name="WTT 林诗栋迎战户上 石洵瑶PK佐藤瞳 赛场原声 12:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/9/28/1000000004041064e35e.png" group-title="体育-今天",WTT 林诗栋迎战户上 石洵瑶PK佐藤瞳 赛场原声 12:00
+#EXTINF:-1 tvg-id="石洵瑶迎战佐藤瞳 林诗栋1-4户上" tvg-name="WTT 石洵瑶迎战佐藤瞳 林诗栋1-4户上 赛场原声 12:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/9/28/1000000004041064e35e.png" group-title="体育-今天",WTT 石洵瑶迎战佐藤瞳 林诗栋1-4户上 赛场原声 12:00
 ${replace}/970119656
-#EXTINF:-1 tvg-id="林诗栋迎战户上 石洵瑶PK佐藤瞳" tvg-name="WTT 林诗栋迎战户上 石洵瑶PK佐藤瞳 英文解说 12:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/9/28/1000000004041064e35e.png" group-title="体育-今天",WTT 林诗栋迎战户上 石洵瑶PK佐藤瞳 英文解说 12:00
-${replace}/970195468
-#EXTINF:-1 tvg-id="精彩回顾：达克沃斯 vs 吴易昺" tvg-name="美国网球公开赛 精彩回顾：达克沃斯 vs 吴易昺 赛场原声 12:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/9/3/100000000364106ba927.jpg" group-title="体育-今天",美国网球公开赛 精彩回顾：达克沃斯 vs 吴易昺 赛场原声 12:00
-${replace}/970050072
-#EXTINF:-1 tvg-id="精彩回顾：达克沃斯 vs 吴易昺" tvg-name="美国网球公开赛 精彩回顾：达克沃斯 vs 吴易昺 赛场原声 12:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/9/3/100000000364106ba927.jpg" group-title="体育-今天",美国网球公开赛 精彩回顾：达克沃斯 vs 吴易昺 赛场原声 12:00
-${replace}/970202118
+#EXTINF:-1 tvg-id="石洵瑶迎战佐藤瞳 林诗栋1-4户上" tvg-name="WTT 石洵瑶迎战佐藤瞳 林诗栋1-4户上 英文解说 12:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/9/28/1000000004041064e35e.png" group-title="体育-今天",WTT 石洵瑶迎战佐藤瞳 林诗栋1-4户上 英文解说 12:00
+${replace}/970119681
+#EXTINF:-1 tvg-id="精彩回顾：达克沃斯 vs 吴易昺" tvg-name="美国网球公开赛 精彩回顾：达克沃斯 vs 吴易昺 【回放】达克沃斯0-3吴易昺（李宁） 12:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/9/3/100000000364106ba927.jpg" group-title="体育-今天",美国网球公开赛 精彩回顾：达克沃斯 vs 吴易昺 【回放】达克沃斯0-3吴易昺（李宁） 12:00
+${replace}/967212487
 #EXTINF:-1 tvg-id="“春兰杯”世界围棋锦标赛8强战" tvg-name="中国围棋协会系列赛事 “春兰杯”世界围棋锦标赛8强战 解说 12:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/7/3/10000000150510690cba.png" group-title="体育-今天",中国围棋协会系列赛事 “春兰杯”世界围棋锦标赛8强战 解说 12:30
 ${replace}/970170771
+#EXTINF:-1 tvg-id="2026-2027国际雪联自由式滑雪U型场地世界杯" tvg-name="滑雪系列赛 2026-2027国际雪联自由式滑雪U型场地世界杯 解说 13:45" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/12/1/1000000016041061e3fd.png" group-title="体育-今天",滑雪系列赛 2026-2027国际雪联自由式滑雪U型场地世界杯 解说 13:45
+${replace}/970219774
+#EXTINF:-1 tvg-id="2026-2027国际雪联自由式滑雪U型场地世界杯" tvg-name="滑雪系列赛 2026-2027国际雪联自由式滑雪U型场地世界杯 清流播出 13:25" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/12/1/1000000016041061e3fd.png" group-title="体育-今天",滑雪系列赛 2026-2027国际雪联自由式滑雪U型场地世界杯 清流播出 13:25
+${replace}/970219841
 #EXTINF:-1 tvg-id="广东嘉瀚科技明星队VS云南省昆明凤凰橡胶足球队" tvg-name="中国传承足球明星联赛 广东嘉瀚科技明星队VS云南省昆明凤凰橡胶足球队 解说 13:50" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/11/30/100000001131106c94a3.png" group-title="体育-今天",中国传承足球明星联赛 广东嘉瀚科技明星队VS云南省昆明凤凰橡胶足球队 解说 13:50
 ${replace}/970082732
 #EXTINF:-1 tvg-id="广东嘉瀚科技明星队VS云南省昆明凤凰橡胶足球队" tvg-name="中国传承足球明星联赛 广东嘉瀚科技明星队VS云南省昆明凤凰橡胶足球队 赛场原声 13:50" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/11/30/100000001131106c94a3.png" group-title="体育-今天",中国传承足球明星联赛 广东嘉瀚科技明星队VS云南省昆明凤凰橡胶足球队 赛场原声 13:50
@@ -431,7 +409,7 @@ ${replace}/970082748
 ${replace}/969943890
 #EXTINF:-1 tvg-id="佛山传承足球队VS青岛海浪明星联足球队" tvg-name="中国传承足球明星联赛 佛山传承足球队VS青岛海浪明星联足球队 赛场原声 13:50" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/11/30/100000001131106c94a3.png" group-title="体育-今天",中国传承足球明星联赛 佛山传承足球队VS青岛海浪明星联足球队 赛场原声 13:50
 ${replace}/969943921
-#EXTINF:-1 tvg-id="精彩回顾：郑钦文 vs 普丁塞娃" tvg-name="美国网球公开赛 精彩回顾：郑钦文 vs 普丁塞娃 赛场原声 15:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/9/3/100000000364106ba927.jpg" group-title="体育-今天",美国网球公开赛 精彩回顾：郑钦文 vs 普丁塞娃 赛场原声 15:00
+#EXTINF:-1 tvg-id="精彩回顾：郑钦文 vs 普丁塞娃" tvg-name="美国网球公开赛 精彩回顾：郑钦文 vs 普丁塞娃 郑钦文 vs 普丁塞娃 15:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/9/3/100000000364106ba927.jpg" group-title="体育-今天",美国网球公开赛 精彩回顾：郑钦文 vs 普丁塞娃 郑钦文 vs 普丁塞娃 15:00
 ${replace}/970050100
 #EXTINF:-1 tvg-id="精彩回顾：郑钦文 vs 普丁塞娃" tvg-name="美国网球公开赛 精彩回顾：郑钦文 vs 普丁塞娃 赛场原声 15:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/9/3/100000000364106ba927.jpg" group-title="体育-今天",美国网球公开赛 精彩回顾：郑钦文 vs 普丁塞娃 赛场原声 15:00
 ${replace}/970202287
@@ -443,6 +421,14 @@ ${replace}/969943954
 ${replace}/969944014
 #EXTINF:-1 tvg-id="山东泰山传承足球队VS四川兴元传承明星队" tvg-name="中国传承足球明星联赛 山东泰山传承足球队VS四川兴元传承明星队 赛场原声 15:50" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/11/30/100000001131106c94a3.png" group-title="体育-今天",中国传承足球明星联赛 山东泰山传承足球队VS四川兴元传承明星队 赛场原声 15:50
 ${replace}/969944039
+#EXTINF:-1 tvg-id="晚间梁王PK一百分 圣坛组合零封取胜" tvg-name="BWF 晚间梁王PK一百分 圣坛组合零封取胜 1号场地 09:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/5/25/100000001055106085dd.png" group-title="体育-今天",BWF 晚间梁王PK一百分 圣坛组合零封取胜 1号场地 09:30
+${replace}/970118945
+#EXTINF:-1 tvg-id="晚间梁王PK一百分 圣坛组合零封取胜" tvg-name="BWF 晚间梁王PK一百分 圣坛组合零封取胜 2号场地 09:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/5/25/100000001055106085dd.png" group-title="体育-今天",BWF 晚间梁王PK一百分 圣坛组合零封取胜 2号场地 09:30
+${replace}/970118957
+#EXTINF:-1 tvg-id="晚间梁王PK一百分 圣坛组合零封取胜" tvg-name="BWF 晚间梁王PK一百分 圣坛组合零封取胜 1号场地英文视角 09:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/5/25/100000001055106085dd.png" group-title="体育-今天",BWF 晚间梁王PK一百分 圣坛组合零封取胜 1号场地英文视角 09:30
+${replace}/970118986
+#EXTINF:-1 tvg-id="晚间梁王PK一百分 圣坛组合零封取胜" tvg-name="BWF 晚间梁王PK一百分 圣坛组合零封取胜 2号场地英文视角 09:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/5/25/100000001055106085dd.png" group-title="体育-今天",BWF 晚间梁王PK一百分 圣坛组合零封取胜 2号场地英文视角 09:30
+${replace}/970119011
 #EXTINF:-1 tvg-id="江苏vs青岛" tvg-name="CBDL 江苏vs青岛 赛场原声 16:50" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/12/3/100000001605106525d8.png" group-title="体育-今天",CBDL 江苏vs青岛 赛场原声 16:50
 ${replace}/970023268
 #EXTINF:-1 tvg-id="高阳索诺天枪VS东京电击" tvg-name="东亚超级联赛 高阳索诺天枪VS东京电击 英文解说 17:50" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/10/1/100000001347106fed66.png" group-title="体育-今天",东亚超级联赛 高阳索诺天枪VS东京电击 英文解说 17:50
@@ -553,11 +539,11 @@ ${replace}/970173628
 ${replace}/970023220
 #EXTINF:-1 tvg-id="福建vs宁波" tvg-name="CBDL 福建vs宁波 赛场原声 19:50" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/12/3/100000001605106525d8.png" group-title="体育-今天",CBDL 福建vs宁波 赛场原声 19:50
 ${replace}/970023423
-#EXTINF:-1 tvg-id="斯诺克单局限时赛day1晚场" tvg-name="斯诺克 斯诺克单局限时赛day1晚场 现场原声 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="体育-今天",斯诺克 斯诺克单局限时赛day1晚场 现场原声 21:00
+#EXTINF:-1 tvg-id="常冰玉、马克·艾伦、张安达出战" tvg-name="斯诺克 常冰玉、马克·艾伦、张安达出战 现场原声 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="体育-今天",斯诺克 常冰玉、马克·艾伦、张安达出战 现场原声 21:00
 ${replace}/970197781
-#EXTINF:-1 tvg-id="斯诺克单局限时赛day1晚场" tvg-name="斯诺克 斯诺克单局限时赛day1晚场 朱峰立 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="体育-今天",斯诺克 斯诺克单局限时赛day1晚场 朱峰立 21:00
+#EXTINF:-1 tvg-id="常冰玉、马克·艾伦、张安达出战" tvg-name="斯诺克 常冰玉、马克·艾伦、张安达出战 朱峰立 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="体育-今天",斯诺克 常冰玉、马克·艾伦、张安达出战 朱峰立 21:00
 ${replace}/970197815
-#EXTINF:-1 tvg-id="斯诺克单局限时赛day1晚场" tvg-name="斯诺克 斯诺克单局限时赛day1晚场 AI智慧观赛 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="体育-今天",斯诺克 斯诺克单局限时赛day1晚场 AI智慧观赛 21:00
+#EXTINF:-1 tvg-id="常冰玉、马克·艾伦、张安达出战" tvg-name="斯诺克 常冰玉、马克·艾伦、张安达出战 AI智慧观赛 21:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="体育-今天",斯诺克 常冰玉、马克·艾伦、张安达出战 AI智慧观赛 21:00
 ${replace}/970197835
 #EXTINF:-1 tvg-id="阿尔卡达格VS阿布扎比半岛足球俱乐部" tvg-name="亚冠二级 阿尔卡达格VS阿布扎比半岛足球俱乐部 周楚雄 21:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/9/11/100000001227106e764f.png" group-title="体育-今天",亚冠二级 阿尔卡达格VS阿布扎比半岛足球俱乐部 周楚雄 21:30
 ${replace}/970017357
@@ -599,16 +585,18 @@ ${replace}/970010836
 ${replace}/970051025
 #EXTINF:-1 tvg-id="巴列卡诺VS毕尔巴鄂竞技" tvg-name="西甲 巴列卡诺VS毕尔巴鄂竞技 智能字幕 02:45" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/4/1/410606c8a.png" group-title="体育-明天",西甲 巴列卡诺VS毕尔巴鄂竞技 智能字幕 02:45
 ${replace}/970012166
-#EXTINF:-1 tvg-id="斯诺克单局限时赛day1凌晨场" tvg-name="斯诺克 斯诺克单局限时赛day1凌晨场 现场原声 03:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="体育-明天",斯诺克 斯诺克单局限时赛day1凌晨场 现场原声 03:00
+#EXTINF:-1 tvg-id="白雨露VS吴宜泽 肖国栋出战" tvg-name="斯诺克 白雨露VS吴宜泽 肖国栋出战 现场原声 03:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="体育-明天",斯诺克 白雨露VS吴宜泽 肖国栋出战 现场原声 03:00
 ${replace}/970197890
-#EXTINF:-1 tvg-id="斯诺克单局限时赛day1凌晨场" tvg-name="斯诺克 斯诺克单局限时赛day1凌晨场 卢正浩 03:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="体育-明天",斯诺克 斯诺克单局限时赛day1凌晨场 卢正浩 03:00
+#EXTINF:-1 tvg-id="白雨露VS吴宜泽 肖国栋出战" tvg-name="斯诺克 白雨露VS吴宜泽 肖国栋出战 卢正浩 03:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="体育-明天",斯诺克 白雨露VS吴宜泽 肖国栋出战 卢正浩 03:00
 ${replace}/970197911
-#EXTINF:-1 tvg-id="斯诺克单局限时赛day1凌晨场" tvg-name="斯诺克 斯诺克单局限时赛day1凌晨场 AI智慧观赛 03:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="体育-明天",斯诺克 斯诺克单局限时赛day1凌晨场 AI智慧观赛 03:00
+#EXTINF:-1 tvg-id="白雨露VS吴宜泽 肖国栋出战" tvg-name="斯诺克 白雨露VS吴宜泽 肖国栋出战 AI智慧观赛 03:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/1/16/100000001001106678f6.jpg" group-title="体育-明天",斯诺克 白雨露VS吴宜泽 肖国栋出战 AI智慧观赛 03:00
 ${replace}/970197953
 #EXTINF:-1 tvg-id="undefined" tvg-name="咪咕体育日报 undefined 咪咕体育日报 第267期 08:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2024/10/7/100000001233106a7b6e.png" group-title="体育-明天",咪咕体育日报 undefined 咪咕体育日报 第267期 08:00
 ${replace}/969920618
 #EXTINF:-1 tvg-id="2026-2027国际雪联自由式滑雪U型场地世界杯" tvg-name="滑雪系列赛 2026-2027国际雪联自由式滑雪U型场地世界杯 解说 09:05" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/12/1/1000000016041061e3fd.png" group-title="体育-明天",滑雪系列赛 2026-2027国际雪联自由式滑雪U型场地世界杯 解说 09:05
-${replace}/970134111
+${replace}/970220707
+#EXTINF:-1 tvg-id="2026-2027国际雪联自由式滑雪U型场地世界杯" tvg-name="滑雪系列赛 2026-2027国际雪联自由式滑雪U型场地世界杯 清流播出 09:05" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/12/1/1000000016041061e3fd.png" group-title="体育-明天",滑雪系列赛 2026-2027国际雪联自由式滑雪U型场地世界杯 清流播出 09:05
+${replace}/970220716
 #EXTINF:-1 tvg-id="BWF世界巡回赛总决赛第二日" tvg-name="BWF BWF世界巡回赛总决赛第二日 1号场地 09:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/5/25/100000001055106085dd.png" group-title="体育-明天",BWF BWF世界巡回赛总决赛第二日 1号场地 09:30
 ${replace}/970119019
 #EXTINF:-1 tvg-id="BWF世界巡回赛总决赛第二日" tvg-name="BWF BWF世界巡回赛总决赛第二日 2号场地 09:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2023/5/25/100000001055106085dd.png" group-title="体育-明天",BWF BWF世界巡回赛总决赛第二日 2号场地 09:30
@@ -663,7 +651,7 @@ ${replace}/970119990
 ${replace}/970119880
 #EXTINF:-1 tvg-id="蒯曼迎首秀 周启豪对决雨果" tvg-name="WTT 蒯曼迎首秀 周启豪对决雨果 英文解说 12:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/9/28/1000000004041064e35e.png" group-title="体育-明天",WTT 蒯曼迎首秀 周启豪对决雨果 英文解说 12:00
 ${replace}/970195410
-#EXTINF:-1 tvg-id="精彩回顾：萨巴伦卡 vs 拉克西莫娃" tvg-name="美国网球公开赛 精彩回顾：萨巴伦卡 vs 拉克西莫娃 赛场原声 12:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/9/3/100000000364106ba927.jpg" group-title="体育-明天",美国网球公开赛 精彩回顾：萨巴伦卡 vs 拉克西莫娃 赛场原声 12:00
+#EXTINF:-1 tvg-id="精彩回顾：萨巴伦卡 vs 拉克西莫娃" tvg-name="美国网球公开赛 精彩回顾：萨巴伦卡 vs 拉克西莫娃 萨巴伦卡vs拉克西莫娃 12:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/9/3/100000000364106ba927.jpg" group-title="体育-明天",美国网球公开赛 精彩回顾：萨巴伦卡 vs 拉克西莫娃 萨巴伦卡vs拉克西莫娃 12:00
 ${replace}/970050119
 #EXTINF:-1 tvg-id="精彩回顾：萨巴伦卡 vs 拉克西莫娃" tvg-name="美国网球公开赛 精彩回顾：萨巴伦卡 vs 拉克西莫娃 赛场原声 12:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/9/3/100000000364106ba927.jpg" group-title="体育-明天",美国网球公开赛 精彩回顾：萨巴伦卡 vs 拉克西莫娃 赛场原声 12:00
 ${replace}/970202313
@@ -675,7 +663,7 @@ ${replace}/969944127
 ${replace}/969944163
 #EXTINF:-1 tvg-id="北京老男孩足球队VS辽宁足球明星队" tvg-name="中国传承足球明星联赛 北京老男孩足球队VS辽宁足球明星队 赛场原声 13:50" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/11/30/100000001131106c94a3.png" group-title="体育-明天",中国传承足球明星联赛 北京老男孩足球队VS辽宁足球明星队 赛场原声 13:50
 ${replace}/969944173
-#EXTINF:-1 tvg-id="精彩回顾：吴易昺 vs 阿尔卡拉斯" tvg-name="美国网球公开赛 精彩回顾：吴易昺 vs 阿尔卡拉斯 赛场原声 15:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/9/3/100000000364106ba927.jpg" group-title="体育-明天",美国网球公开赛 精彩回顾：吴易昺 vs 阿尔卡拉斯 赛场原声 15:00
+#EXTINF:-1 tvg-id="精彩回顾：吴易昺 vs 阿尔卡拉斯" tvg-name="美国网球公开赛 精彩回顾：吴易昺 vs 阿尔卡拉斯 吴易昺 vs 阿尔卡拉斯 15:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/9/3/100000000364106ba927.jpg" group-title="体育-明天",美国网球公开赛 精彩回顾：吴易昺 vs 阿尔卡拉斯 吴易昺 vs 阿尔卡拉斯 15:00
 ${replace}/970050136
 #EXTINF:-1 tvg-id="精彩回顾：吴易昺 vs 阿尔卡拉斯" tvg-name="美国网球公开赛 精彩回顾：吴易昺 vs 阿尔卡拉斯 赛场原声 15:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/9/3/100000000364106ba927.jpg" group-title="体育-明天",美国网球公开赛 精彩回顾：吴易昺 vs 阿尔卡拉斯 赛场原声 15:00
 ${replace}/970202325
@@ -689,6 +677,8 @@ ${replace}/970083478
 ${replace}/970083484
 #EXTINF:-1 tvg-id="青岛vs山东" tvg-name="CBDL 青岛vs山东 赛场原声 16:50" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2026/12/3/100000001605106525d8.png" group-title="体育-明天",CBDL 青岛vs山东 赛场原声 16:50
 ${replace}/970023326
+#EXTINF:-1 tvg-id="《篮色狂想》第八期" tvg-name="CBA 《篮色狂想》第八期 篮色狂想 17:30" tvg-logo="https://img.cmvideo.cn/publish/noms_wc/nomsworldcup/2026/10/29/77QSIPFP23ML.png" group-title="体育-明天",CBA 《篮色狂想》第八期 篮色狂想 17:30
+${replace}/970173259
 #EXTINF:-1 tvg-id="孙颖莎vs陈幸同 莫雷加德对决小布" tvg-name="WTT 孙颖莎vs陈幸同 莫雷加德对决小布 周冠达 侯英超 程靖淇 17:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/9/28/1000000004041064e35e.png" group-title="体育-明天",WTT 孙颖莎vs陈幸同 莫雷加德对决小布 周冠达 侯英超 程靖淇 17:00
 ${replace}/970120047
 #EXTINF:-1 tvg-id="孙颖莎vs陈幸同 莫雷加德对决小布" tvg-name="WTT 孙颖莎vs陈幸同 莫雷加德对决小布 赛场原声 18:00" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2025/9/28/1000000004041064e35e.png" group-title="体育-明天",WTT 孙颖莎vs陈幸同 莫雷加德对决小布 赛场原声 18:00
