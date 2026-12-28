@@ -2706,59 +2706,68 @@
     <channel id="CGTN">
         <display-name lang="zh">CGTN</display-name>
     </channel>
-    <programme channel="CGTN" start="20261228000000 +0800" stop="20261228010000 +0800">
-        <title lang="zh">全球财经</title>
+    <programme channel="CGTN" start="20261228000000 +0800" stop="20261228003000 +0800">
+        <title lang="zh">今日世界</title>
     </programme>
-    <programme channel="CGTN" start="20261228010000 +0800" stop="20261228020000 +0800">
+    <programme channel="CGTN" start="20261228003000 +0800" stop="20261228010000 +0800">
+        <title lang="zh">锋向标</title>
+    </programme>
+    <programme channel="CGTN" start="20261228010000 +0800" stop="20261228013000 +0800">
         <title lang="zh">非洲直播室</title>
     </programme>
-    <programme channel="CGTN" start="20261228020000 +0800" stop="20261228030000 +0800">
-        <title lang="zh">全球财经</title>
+    <programme channel="CGTN" start="20261228013000 +0800" stop="20261228020000 +0800">
+        <title lang="zh">非洲人物</title>
+    </programme>
+    <programme channel="CGTN" start="20261228020000 +0800" stop="20261228023000 +0800">
+        <title lang="zh">锋向标</title>
+    </programme>
+    <programme channel="CGTN" start="20261228023000 +0800" stop="20261228030000 +0800">
+        <title lang="zh">对话非洲</title>
     </programme>
     <programme channel="CGTN" start="20261228030000 +0800" stop="20261228033000 +0800">
         <title lang="zh">今日世界</title>
     </programme>
     <programme channel="CGTN" start="20261228033000 +0800" stop="20261228040000 +0800">
-        <title lang="zh">世界观察</title>
+        <title lang="zh">传承中国</title>
     </programme>
     <programme channel="CGTN" start="20261228040000 +0800" stop="20261228043000 +0800">
         <title lang="zh">今日世界</title>
     </programme>
     <programme channel="CGTN" start="20261228043000 +0800" stop="20261228050000 +0800">
-        <title lang="zh">对话</title>
+        <title lang="zh">旅游指南</title>
     </programme>
     <programme channel="CGTN" start="20261228050000 +0800" stop="20261228053000 +0800">
-        <title lang="zh">全球财经</title>
+        <title lang="zh">今日世界</title>
     </programme>
     <programme channel="CGTN" start="20261228053000 +0800" stop="20261228060000 +0800">
-        <title lang="zh">舆论纵贯线</title>
+        <title lang="zh">亚洲观察</title>
     </programme>
-    <programme channel="CGTN" start="20261228060000 +0800" stop="20261228063000 +0800">
-        <title lang="zh">今日世界</title>
-    </programme>
-    <programme channel="CGTN" start="20261228063000 +0800" stop="20261228070000 +0800">
-        <title lang="zh">中国再发现</title>
+    <programme channel="CGTN" start="20261228060000 +0800" stop="20261228070000 +0800">
+        <title lang="zh">美洲观察</title>
     </programme>
     <programme channel="CGTN" start="20261228070000 +0800" stop="20261228073000 +0800">
-        <title lang="zh">热点</title>
-    </programme>
-    <programme channel="CGTN" start="20261228073000 +0800" stop="20261228080000 +0800">
         <title lang="zh">今日世界</title>
     </programme>
-    <programme channel="CGTN" start="20261228080000 +0800" stop="20261228090000 +0800">
-        <title lang="zh">全球财经</title>
+    <programme channel="CGTN" start="20261228073000 +0800" stop="20261228080000 +0800">
+        <title lang="zh">非洲人物</title>
+    </programme>
+    <programme channel="CGTN" start="20261228080000 +0800" stop="20261228083000 +0800">
+        <title lang="zh">今日世界</title>
+    </programme>
+    <programme channel="CGTN" start="20261228083000 +0800" stop="20261228090000 +0800">
+        <title lang="zh">传承中国</title>
     </programme>
     <programme channel="CGTN" start="20261228090000 +0800" stop="20261228093000 +0800">
         <title lang="zh">今日世界</title>
     </programme>
     <programme channel="CGTN" start="20261228093000 +0800" stop="20261228100000 +0800">
-        <title lang="zh">中国24小时</title>
+        <title lang="zh">锋向标</title>
     </programme>
     <programme channel="CGTN" start="20261228100000 +0800" stop="20261228103000 +0800">
         <title lang="zh">今日世界</title>
     </programme>
     <programme channel="CGTN" start="20261228103000 +0800" stop="20261228110000 +0800">
-        <title lang="zh">世界观察</title>
+        <title lang="zh">旅游指南</title>
     </programme>
     <programme channel="CGTN" start="20261228110000 +0800" stop="20261228111500 +0800">
         <title lang="zh">今日世界</title>
@@ -2772,20 +2781,14 @@
     <programme channel="CGTN" start="20261228120000 +0800" stop="20261228130000 +0800">
         <title lang="zh">环球瞭望</title>
     </programme>
-    <programme channel="CGTN" start="20261228130000 +0800" stop="20261228131500 +0800">
-        <title lang="zh">今日世界</title>
-    </programme>
-    <programme channel="CGTN" start="20261228131500 +0800" stop="20261228133000 +0800">
-        <title lang="zh">环球体育</title>
-    </programme>
-    <programme channel="CGTN" start="20261228133000 +0800" stop="20261228140000 +0800">
-        <title lang="zh">亚洲观察</title>
+    <programme channel="CGTN" start="20261228130000 +0800" stop="20261228140000 +0800">
+        <title lang="zh">全球南方的声音</title>
     </programme>
     <programme channel="CGTN" start="20261228140000 +0800" stop="20261228143000 +0800">
         <title lang="zh">今日世界</title>
     </programme>
     <programme channel="CGTN" start="20261228143000 +0800" stop="20261228150000 +0800">
-        <title lang="zh">热点</title>
+        <title lang="zh">锋向标</title>
     </programme>
     <programme channel="CGTN" start="20261228150000 +0800" stop="20261228153000 +0800">
         <title lang="zh">今日世界</title>
@@ -2799,11 +2802,8 @@
     <programme channel="CGTN" start="20261228161500 +0800" stop="20261228170000 +0800">
         <title lang="zh">全球财经</title>
     </programme>
-    <programme channel="CGTN" start="20261228170000 +0800" stop="20261228173000 +0800">
-        <title lang="zh">今日世界</title>
-    </programme>
-    <programme channel="CGTN" start="20261228173000 +0800" stop="20261228180000 +0800">
-        <title lang="zh">文化速递</title>
+    <programme channel="CGTN" start="20261228170000 +0800" stop="20261228180000 +0800">
+        <title lang="zh">全球南方的声音</title>
     </programme>
     <programme channel="CGTN" start="20261228180000 +0800" stop="20261228181500 +0800">
         <title lang="zh">今日世界</title>
@@ -3390,7 +3390,7 @@
     <programme channel="陕西体育休闲频道" start="20261228233800 +0800" stop="20261228233900 +0800">
         <title lang="zh">导视</title>
     </programme>
-    <programme channel="陕西体育休闲频道" start="20261228233900 +0800" stop="20261229000000 +0800">
+    <programme channel="陕西体育休闲频道" start="20261228233900 +0800" stop="20261229012000 +0800">
         <title lang="zh">天下赛场</title>
     </programme>
     <channel id="24小时城市联赛轮播台">
@@ -8523,7 +8523,7 @@
     <programme channel="陕西新闻资讯频道" start="20261228234400 +0800" stop="20261228234900 +0800">
         <title lang="zh">孙凯读书</title>
     </programme>
-    <programme channel="陕西新闻资讯频道" start="20261228234900 +0800" stop="20261229000000 +0800">
+    <programme channel="陕西新闻资讯频道" start="20261228234900 +0800" stop="20261229005900 +0800">
         <title lang="zh">星光剧场：大秧歌 77-78</title>
     </programme>
     <channel id="财富天下">
